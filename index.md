@@ -8,3 +8,4 @@ Welcome to the privacy policies page for Expedire Innovations. Click the links b
 - [TriMorris](./TriMorris/trimorris-privacy-policy.md)
 - [Zling](./Zling/zling-privacy-policy.md)
 - [Abjadify](./Abjadify/zling-privacy-policy.md)
+- [OwnPlay](./OwnPlay/ownplay-privacy-policy.md)

@@ -74,7 +74,7 @@ We may update this Privacy Policy occasionally. Any changes will be posted here,
 ## 8. Contact Us
 
 If you have any questions about this Privacy Policy, please contact us at:
-**Email**: [YOUR CONTACT EMAIL]
+**Email**: expedireinnovations@gmail.com
 
 ---
 
